@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+<h1 style="display: flex; justify-content: space-around">Welcome to Basic Calculator</h1>
+<form action="calculator">
+<div style="display: flex; justify-content: space-around;margin-left:40%; flex-direction: column; width: 20%">
+<label for="a">Enter first value : </label>
+<input type="text" id="a" name="aval"><br>
+<label for="b">Enter second value : </label>
+<input type="text" id="b" name="bval">
+<h3>Choose Operation:</h3>
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; width: 160px;">
+<label for="add">+(Addition)</label>
+<input type="radio" id="add" name="operation" value="+">
+</div>
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; width: 160px;">
+<label for="sub">-(Subtraction)</label>
+<input type="radio" id="sub" name="operation" value="-">
+</div>
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; width: 160px;">
+<label for="mult">X(Multiplication)</label>
+<input type="radio" id="mult" name="operation" value="*">
+</div>
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; width: 160px;">
+<label for="div">/(Division)</label>
+<input type="radio" id="div" name="operation" value="/">
+</div>
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; width: 160px;">
+<label for="modulo">%(Modulo Division)</label>
+<input type="radio" id="modulo" name="operation" value="%">
+</div>
+<br>
+<input type="submit">
+</div>
+</form>
+
+</body>
+</html>

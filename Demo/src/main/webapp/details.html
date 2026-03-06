@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>User Registration Form</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.container{
+    background:#ffffff;
+    width:100%;
+    max-width:450px;
+    padding:30px 25px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+.container h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#333;
+}
+
+label{
+    display:block;
+    margin-top:12px;
+    font-weight:bold;
+    font-size:14px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+select,
+textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    font-size:14px;
+}
+
+textarea{
+    resize:none;
+}
+
+.gender-box{
+    margin-top:8px;
+}
+
+.gender-box input{
+    margin-right:5px;
+}
+
+.button-group{
+    display:flex;
+    gap:10px;
+    margin-top:20px;
+}
+
+button{
+    flex:1;
+    padding:12px;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.register-btn{
+    background:#667eea;
+    color:white;
+}
+
+.register-btn:hover{
+    background:#5a67d8;
+}
+
+.reset-btn{
+    background:#e53e3e;
+    color:white;
+}
+
+.reset-btn:hover{
+    background:#c53030;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>User Registration</h2>
+
+<form action="Details" method="post">
+
+<label>Initial</label>
+<input type="text" name="initial" required>
+
+<label>Name</label>
+<input type="text" name="name" required>
+
+<label>Father Name</label>
+<input type="text" name="fname">
+
+<label>Mother Name</label>
+<input type="text" name="mname">
+
+<label>Age</label>
+<input type="number" name="age" required>
+
+<label>Email</label>
+<input type="email" name="email" required>
+
+<label>Gender</label>
+<div class="gender-box">
+<input type="radio" name="gender" value="Male" required> Male
+<input type="radio" name="gender" value="Female"> Female
+</div>
+
+<label>Qualification</label>
+<select name="qualification" required>
+<option value="" disabled selected>Select Qualification</option>
+<option value="B.Tech">B.Tech</option>
+<option value="B.Sc">B.Sc</option>
+<option value="M.Tech">M.Tech</option>
+<option value="MCA">MCA</option>
+</select>
+
+<label>Address</label>
+<textarea name="address" rows="3"></textarea>
+
+<div class="button-group">
+<button type="submit" class="register-btn">Register</button>
+<button type="reset" class="reset-btn">Reset</button>
+</div>
+
+</form>
+
+</div>
+
+</body>
+</html>
